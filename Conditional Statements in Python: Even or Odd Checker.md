@@ -13,9 +13,9 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 ### if(a%2==0):
-###    print("EVEN")
+       print("EVEN")
 ### else:
-###    print("ODD")
+       print("ODD")
 
 ## Output
 <img width="571" height="445" alt="749450779-4a1a9165-1a4e-4edd-b59a-e25596521c33" src="https://github.com/user-attachments/assets/24427cca-ff5f-40c8-b5aa-de947db51d69" />
