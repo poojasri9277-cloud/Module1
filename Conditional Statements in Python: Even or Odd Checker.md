@@ -13,10 +13,10 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ### 🧾 Program
 ```
-### if(a%2==0):
-###    print("EVEN")
-### else:
-###    print("ODD")
+ if(a%2==0):
+    print("EVEN")
+ else:
+    print("ODD")
 ```
 
 ## Output
